@@ -4,4 +4,6 @@
 ---
 ### [Анализ рисков](https://github.com/Bryanskaya/TeamDev/wiki/%D0%90%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7-%D1%80%D0%B8%D1%81%D0%BA%D0%BE%D0%B2)
 
+### [Figma](https://www.figma.com/file/QiUvqzk1k4BiVKIQIZzDf1/TeamDev?node-id=4%3A351)
+
 ### [Swagger](https://app.swaggerhub.com/apis/fairay/TeamDev/1.0.0)
